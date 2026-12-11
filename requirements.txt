@@ -1,0 +1,10 @@
+# Paper Snowflake Cutout — dependencies
+# This application uses only the Python standard library.
+# No third-party packages are required.
+#
+# Python >= 3.8 recommended.
+# Tkinter is included with the standard CPython distribution.
+# If it is missing on your system (common on some Linux distros), install it with:
+#   Debian/Ubuntu : sudo apt-get install python3-tk
+#   Fedora/RHEL   : sudo dnf install python3-tkinter
+#   Arch Linux    : sudo pacman -S tk
